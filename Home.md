@@ -1,6 +1,6 @@
 # Welcome to the clonezilla wiki!
 
-[Step-by-step docs](/stevenshiau/clonezilla/wiki/Step-By-Step-Docs)
+[Step-by-step docs](/DamianS-eng/clonezilla/wiki/Step-By-Step-Docs)
 
 ## What is Clonezilla?
 
